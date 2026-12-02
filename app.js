@@ -13,7 +13,7 @@ const app = express();
 
 app.use(
     cors({
-        origin: ["http://localhost:5173", "https://delivery-api-c2y8.onrender.com/"],
+        origin: ["http://localhost:5173", "https://delivery-web-2sg7.onrender.com"],
     })
 );
 app.use(express.json());
